@@ -24,13 +24,13 @@ Cualquiera sea su elección seguro, como yo, tendrá la cintura y el cuerpo defi
 
 ## Cremas Quema Grasas
 
-La ciencia a podido revolucionar las cremas quemagrasas utilizando esencias naturales las cremas quema grasas se utilizan en los SPA profesionales
+La ciencia a podido revolucionar las cremas quemagrasas utilizando esencias naturales las cremas quema grasas se utilizan en los [SPA profesionales](http://masajereductivo.com)
 
 ## ¿Cómo dar un masaje con rodillo? 
 
 Una de las preguntas a la cual nos enfrentamos cuando vamos a usar los diferentes tratamientos para tonificar y eliminar la grasa localizada en nuestro cuerpo es cómo realizar los masajes.
 
-En el caso específico de los masajes con rodillo debes saber que para dar un buen masaje con este debes seguir unos pasos específicos. Estos te los daré aquí para hacer de tu meta de tener un cuerpo tonificado y libre de grasa una realidad.
+En el caso específico de los masajes con rodillo debes saber que para dar un buen m con este debes seguir unos pasos específicos. Estos te los daré aquí para hacer de tu meta de tener un cuerpo tonificado masaje y libre de grasa una realidad.
 
 Antes de empezar con los pasos debes saber que esta técnica, para eliminar grasa y tonificar o reafirmar los tejidos, es usada por hombres y mujeres desde hace ya más de 40 años. Con todo este tiempo de recorrido se cuenta en la actualidad con nueva tecnología, más especializada, para lograr mejores resultados.
 
@@ -49,4 +49,4 @@ Lo primero que debe saber, para usar de forma perfecta este rodillo, es la forma
 
 ## DoTerra
 
-Las mejores aceites naturales, siempre debes de utilizar aceites esenciales con base de aceite de coco para que tus iniciales rindan mas y los aproveches
+Las mejores aceites naturales, siempre debes de utilizar aceites esenciales con base de [aceite de coco](https://usapromociones.com) para que tus iniciales rindan más y los aproveches
